@@ -1,0 +1,25 @@
+# ===== macOS 系统文件 =====
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# ===== Swift Package Manager =====
+.build/
+.swiftpm/
+
+# ===== Xcode =====
+xcuserdata/
+*.xcuserstate
+DerivedData/
+
+# ===== 构建产物 =====
+dist/
+*.app
+
+# ===== 本地编译出的二进制 =====
+check_api
+
+# ===== IDE / 编辑器配置 =====
+.vscode/
+.idea/
